@@ -1,0 +1,10 @@
+name: ara5972
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Coffee, Sugarcane & Cash Crops Chronicler — Diary of sugarcane and cash crops (ARA 5972, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5972:
+    main: src/main.cr
